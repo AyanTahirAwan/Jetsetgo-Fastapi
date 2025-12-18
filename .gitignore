@@ -1,0 +1,14 @@
+# Python
+
+__pycache__/
+*.pyc
+
+# Virtual environment
+apienv/
+venv/
+.env
+
+# OS
+.DS_Store
+.env
+*.env

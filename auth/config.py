@@ -1,0 +1,5 @@
+from datetime import timedelta
+
+SECRET_KEY = "22247076"
+ALGORITHM = "HS256"
+ACCESS_TOKEN_EXPIRES_IN = 30
